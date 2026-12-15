@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Comparing agents and automated tools on cryo-EM decisions and workflows"><title>Decisions | Autonomous cryo-EM benchmarks</title><link rel="icon" type="image/svg+xml" href="./open-frame-logo.svg"><link rel="stylesheet" href="./platform.css"><link rel="stylesheet" href="./workflow.css"><script defer src="./run-data.js"></script><script defer src="./platform.js"></script></head><body class="results production"><a class="skip" href="#content">Skip to content</a><header><div class="shell mast"><a class="brand" href="./index.html"><img class="site-mark" src="./open-frame-logo.svg" alt="" width="37" height="37">Autonomous cryo-EM benchmarks</a><span class="version">DRAFT PROTOCOL / V0.5</span></div></header><div class="shell desk"><nav class="desk-nav" aria-label="Site navigation"><div class="benchmark-nav-group" role="group" aria-labelledby="benchmark-nav-heading"><p class="label" id="benchmark-nav-heading">BENCHMARK</p><a href="./decisions.html" aria-current="page">Decisions</a><a href="./workflows.html">Workflows</a></div><a class="nav-section-link" href="./updates.html">Release Watch</a><a class="nav-section-link" href="./about.html">About</a></nav><main id="content"><div class="intro"><h1>Decisions</h1><p class="subtitle">Benchmarks for individual cryo-EM decisions. Results appear on each benchmark page when available.</p></div><section id="single-particle-workflow" class="workflow" aria-labelledby="workflow-title">
+  <h2 id="workflow-title">Single-particle cryo-EM decisions by stage</h2>
+  <p class="wf-deck">Choose a stage to see what we test.</p>
+  <ol role="list" class="wf-flow wf-strip">
+<li class="wf-stage">
+    <span class="wf-art" aria-hidden="true"><svg viewBox="0 0 120 76" focusable="false"><use href="./workflow-icons.svg#data-collection"></use></svg></span>
+    <div class="wf-info"><h3><a href="./decisions.html#data-collection">Data collection</a></h3><p>Choose targets and collect movies</p></div>
+    <span class="wf-status">Planned</span>
+  </li>
+<li class="wf-stage wf-live" id="micrograph-report">
+    <span class="wf-art wf-specimen" aria-hidden="true"><img src="./assets/workflow/beta-gal-micrograph.webp" alt="" width="300" height="180"></span>
+    <div class="wf-info"><h3><a href="./micrograph-assessing.html">Micrograph curation</a></h3><p>Keep or discard images</p></div>
+    <span class="wf-status">Results available</span>
+  </li>
+<li class="wf-stage">
+    <span class="wf-art wf-specimen" aria-hidden="true"><img src="./assets/workflow/beta-gal-particles.webp" alt="" width="300" height="180"></span>
+    <div class="wf-info"><h3><a href="./decisions.html#particle-selection">Particle selection</a></h3><p>Pick and extract particles</p></div>
+    <span class="wf-status">Planned</span>
+  </li>
+<li class="wf-stage">
+    <span class="wf-art wf-specimen" aria-hidden="true"><img src="./assets/workflow/beta-gal-classes.webp" alt="" width="300" height="176"></span>
+    <div class="wf-info"><h3><a href="./decisions.html#class-averages">Class averages</a></h3><p>Select 2D classes</p></div>
+    <span class="wf-status">Planned</span>
+  </li>
+<li class="wf-stage">
+    <span class="wf-art wf-map" aria-hidden="true"><img src="./assets/workflow/beta-gal-map.webp" alt="" width="231" height="195"></span>
+    <div class="wf-info"><h3><a href="./decisions.html#reconstructions">3D reconstructions</a></h3><p>Reconstruct from selected particles</p></div>
+    <span class="wf-status">Planned</span>
+  </li>
+</ol>
+<p class="wf-credit">Illustrated specimen: β-galactosidase. <a href="#workflow-art">Image sources</a>.</p>
+</section>
+<div class="split task-heading"><h2>Available and planned decision benchmarks</h2><span class="quiet">One scored evaluation</span></div><ul class="catalog">
+<li id="data-collection"><span class="code" aria-hidden="true">DC</span><div><h3>Data collection</h3><p>Choose a grid square or hole to image.</p></div><span class="badge">Planned</span></li>
+<li id="micrograph-curation"><span class="code" aria-hidden="true">MG</span><div><h3><a href="./micrograph-assessing.html">Micrograph assessing</a></h3><p>Classify micrographs using the image alone.</p><small>Image-only · 100 images · Four models</small></div><span class="badge good">Results available</span></li>
+<li id="particle-selection"><span class="code" aria-hidden="true">PT</span><div><h3>Particle selection</h3><p>Compare particle picks or decide which picks to retain.</p></div><span class="badge">Planned</span></li>
+<li id="class-averages"><span class="code" aria-hidden="true">2D</span><div><h3>Class averages: 2D class selection</h3><p>Decide which class averages to carry into 3D.</p></div><span class="badge">Planned</span></li>
+<li id="reconstructions"><span class="code" aria-hidden="true">3D</span><div><h3>3D reconstructions</h3><p>Assess a 3D map and its validation outputs.</p></div><span class="badge">Planned</span></li>
+</ul><section class="method-notes change-note" aria-labelledby="workflow-art"><h2 id="workflow-art">Workflow artwork</h2><p>The β-galactosidase cartoon uses the fitted tetramer from <a href="https://www.rcsb.org/structure/5A1A">PDB 5A1A</a>, associated with the <a href="https://www.ebi.ac.uk/emdb/EMD-2984">EMD-2984</a> reconstruction (Bartesaghi et al., 2015). Particles and 2D classes use projections of that same model. These are illustrations, not experimental micrographs, measured class averages, or benchmark data.</p></section><footer><span>Autonomous cryo-EM benchmarks</span></footer></main></div></body></html>
