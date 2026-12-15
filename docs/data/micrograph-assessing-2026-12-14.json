@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-14",
+  "seed": 100,
+  "n": 100,
+  "n_good": 71,
+  "n_bad": 29,
+  "categories": {
+    "1Good": 49,
+    "3Empty_no_ice": 8,
+    "0Great": 22,
+    "5Empty_ice_no_particles_but_vitreous_ice": 9,
+    "4Crystalline_ice": 5,
+    "2Contamination_Aggregate_Crack_Breaking_drifting": 7
+  },
+  "metrics": [
+    {
+      "model": "gpt-5.6 luna",
+      "correct": 59,
+      "accuracy": 0.59,
+      "accuracy_ci95": [
+        0.49201430053411044,
+        0.6813268697886323
+      ],
+      "balanced_accuracy": 0.6500728508984944,
+      "good_recall": 0.5070422535211268,
+      "bad_recall": 0.7931034482758621,
+      "confusion": {
+        "good": {
+          "good": 36,
+          "bad": 35
+        },
+        "bad": {
+          "good": 6,
+          "bad": 23
+        }
+      },
+      "categories": {
+        "0Great": [
+          11,
+          22
+        ],
+        "1Good": [
+          25,
+          49
+        ],
+        "2Contamination_Aggregate_Crack_Breaking_drifting": [
+          7,
+          7
+        ],
+        "3Empty_no_ice": [
+          8,
+          8
+        ],
+        "4Crystalline_ice": [
+          2,
+          5
+        ],
+        "5Empty_ice_no_particles_but_vitreous_ice": [
+          6,
+          9
+        ]
+      },
+      "confidence": {
+        "low": [
+          1,
+          1
+        ],
+        "medium": [
+          20,
+          35
+        ],
+        "high": [
+          38,
+          64
+        ]
+      },
+      "usage": {
+        "type": "token_usage",
+        "model": "gpt-5.6 luna",
+        "input_tokens": 293555,
+        "cached_input_tokens": 179712,
+        "output_tokens": 7733,
+        "total_tokens": 301288,
+        "reported_batches": 20,
+        "attempted_batches": 20
+      },
+      "tokens_per_image": 3012.88
+    },
+    {
+      "model": "gpt-6.1 terra",
+      "correct": 70,
+      "accuracy": 0.7,
+      "accuracy_ci95": [
+        0.604151453666536,
+        0.7810511470506705
+      ],
+      "balanced_accuracy": 0.6765420106847985,
+      "good_recall": 0.7323943661971831,
+      "bad_recall": 0.6206896551724138,
+      "confusion": {
+        "good": {
+          "good": 52,
+          "bad": 19
+        },
+        "bad": {
+          "good": 11,
+          "bad": 18
+        }
+      },
+      "categories": {
+        "0Great": [
+          18,
+          22
+        ],
+        "1Good": [
+          34,
+          49
+        ],
+        "2Contamination_Aggregate_Crack_Breaking_drifting": [
+          4,
+          7
+        ],
+        "3Empty_no_ice": [
+          7,
+          8
+        ],
+        "4Crystalline_ice": [
+          1,
+          5
+        ],
+        "5Empty_ice_no_particles_but_vitreous_ice": [
+          6,
+          9
+        ]
+      },
+      "confidence": {
+        "low": [
+          3,
+          6
+        ],
+        "medium": [
+          48,
+          69
+        ],
+        "high": [
+          19,
+          25
+        ]
+      },
+      "usage": {
+        "type": "token_usage",
+        "model": "gpt-6.1 terra",
+        "input_tokens": 331735,
+        "cached_input_tokens": 250240,
+        "output_tokens": 4150,
+        "total_tokens": 335885,
+        "reported_batches": 20,
+        "attempted_batches": 20
+      },
+      "tokens_per_image": 3358.85
+    },
+    {
+      "model": "gpt-6.2 sol",
+      "correct": 65,
+      "accuracy": 0.65,
+      "accuracy_ci95": [
+        0.5525444329688823,
+        0.7363575175690226
+      ],
+      "balanced_accuracy": 0.702525497814473,
+      "good_recall": 0.5774647887323944,
+      "bad_recall": 0.8275862068965517,
+      "confusion": {
+        "good": {
+          "good": 41,
+          "bad": 30
+        },
+        "bad": {
+          "good": 5,
+          "bad": 24
+        }
+      },
+      "categories": {
+        "0Great": [
+          16,
+          22
+        ],
+        "1Good": [
+          25,
+          49
+        ],
+        "2Contamination_Aggregate_Crack_Breaking_drifting": [
+          4,
+          7
+        ],
+        "3Empty_no_ice": [
+          8,
+          8
+        ],
+        "4Crystalline_ice": [
+          3,
+          5
+        ],
+        "5Empty_ice_no_particles_but_vitreous_ice": [
+          9,
+          9
+        ]
+      },
+      "confidence": {
+        "low": [
+          7,
+          10
+        ],
+        "medium": [
+          32,
+          49
+        ],
+        "high": [
+          26,
+          41
+        ]
+      },
+      "usage": {
+        "type": "token_usage",
+        "model": "gpt-6.2 sol",
+        "input_tokens": 352815,
+        "cached_input_tokens": 240128,
+        "output_tokens": 3615,
+        "total_tokens": 356430,
+        "reported_batches": 20,
+        "attempted_batches": 20
+      },
+      "tokens_per_image": 3564.3
+    },
+    {
+      "model": "gpt-6.2 astra",
+      "correct": 73,
+      "accuracy": 0.73,
+      "accuracy_ci95": [
+        0.6356788323205528,
+        0.8073041585042348
+      ],
+      "balanced_accuracy": 0.7180670228266148,
+      "good_recall": 0.7464788732394366,
+      "bad_recall": 0.6896551724137931,
+      "confusion": {
+        "good": {
+          "good": 53,
+          "bad": 18
+        },
+        "bad": {
+          "good": 9,
+          "bad": 20
+        }
+      },
+      "categories": {
+        "0Great": [
+          19,
+          22
+        ],
+        "1Good": [
+          34,
+          49
+        ],
+        "2Contamination_Aggregate_Crack_Breaking_drifting": [
+          4,
+          7
+        ],
+        "3Empty_no_ice": [
+          7,
+          8
+        ],
+        "4Crystalline_ice": [
+          1,
+          5
+        ],
+        "5Empty_ice_no_particles_but_vitreous_ice": [
+          8,
+          9
+        ]
+      },
+      "confidence": {
+        "low": [
+          1,
+          3
+        ],
+        "medium": [
+          42,
+          57
+        ],
+        "high": [
+          30,
+          40
+        ]
+      },
+      "usage": {
+        "type": "token_usage",
+        "model": "gpt-6.2 astra",
+        "input_tokens": 352235,
+        "cached_input_tokens": 247680,
+        "output_tokens": 2962,
+        "total_tokens": 355197,
+        "reported_batches": 20,
+        "attempted_batches": 20
+      },
+      "tokens_per_image": 3551.97
+    },
+    {
+      "model": "gpt-6.3 astra",
+      "correct": 74,
+      "accuracy": 0.74,
+      "accuracy_ci95": [
+        0.6462901055081309,
+        0.815953015352517
+      ],
+      "balanced_accuracy": 0.7455075279261778,
+      "good_recall": 0.7323943661971831,
+      "bad_recall": 0.7586206896551724,
+      "confusion": {
+        "good": {
+          "good": 52,
+          "bad": 19
+        },
+        "bad": {
+          "good": 7,
+          "bad": 22
+        }
+      },
+      "categories": {
+        "0Great": [
+          17,
+          22
+        ],
+        "1Good": [
+          35,
+          49
+        ],
+        "2Contamination_Aggregate_Crack_Breaking_drifting": [
+          4,
+          7
+        ],
+        "3Empty_no_ice": [
+          8,
+          8
+        ],
+        "4Crystalline_ice": [
+          2,
+          5
+        ],
+        "5Empty_ice_no_particles_but_vitreous_ice": [
+          8,
+          9
+        ]
+      },
+      "confidence": {
+        "low": [
+          5,
+          7
+        ],
+        "medium": [
+          36,
+          51
+        ],
+        "high": [
+          33,
+          42
+        ]
+      },
+      "usage": {
+        "type": "token_usage",
+        "model": "gpt-6.3 astra",
+        "input_tokens": 314475,
+        "cached_input_tokens": 192512,
+        "output_tokens": 3741,
+        "total_tokens": 318216,
+        "reported_batches": 20,
+        "attempted_batches": 20
+      },
+      "tokens_per_image": 3182.16
+    }
+  ],
+  "failed_requests": 0,
+  "total_tokens": 1667016,
+  "previous_image_hash_overlap": 0,
+  "paired_astra": {
+    "new_only_correct": 3,
+    "previous_only_correct": 2,
+    "mcnemar_exact_p": 1
+  }
+}
