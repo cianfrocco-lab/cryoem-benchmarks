@@ -1,3 +1,4 @@
+.intro .subtitle + p{margin-top:1.25rem}
 .home-results,.home-event{max-width:46rem}
 .home-results h2{margin-bottom:.5rem}
 .home-result-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}

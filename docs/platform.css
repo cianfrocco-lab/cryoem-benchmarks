@@ -37,3 +37,4 @@
 .desk-nav .nav-section-link[aria-current]{padding-left:.45rem}
 @media(max-width:760px){.production .benchmark-nav-group{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem}.production .desk-nav .nav-section-link{border-top:0;border-left:1px solid var(--line);margin-top:0;padding:.42rem .55rem;font:inherit;font-size:.92rem;letter-spacing:normal;text-transform:none}.production .desk-nav .nav-section-link[aria-current]{font-weight:700}}
 .desk-nav .nav-section-link + .nav-section-link{margin-top:0;border-top:0}
+.site-footer{display:flex;flex-direction:column;align-items:flex-start;gap:.2rem}
