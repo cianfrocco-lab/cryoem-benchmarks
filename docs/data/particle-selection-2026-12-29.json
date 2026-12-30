@@ -1,0 +1,769 @@
+{
+  "date": "2026-12-29",
+  "benchmark": "Particle selection: particle-picking assessment",
+  "description": "Three-label prediction run using Underpicked, OK and Overpicked. Same 192 reference fields across all five models.",
+  "n": 192,
+  "reference_counts": {
+    "1": 25,
+    "2": 88,
+    "3": 79
+  },
+  "labels": {
+    "1": {
+      "name": "Underpicked",
+      "definition": "Frequent clear misses, mostly plausible picks."
+    },
+    "2": {
+      "name": "OK",
+      "definition": "Acceptable coverage and few incorrect picks."
+    },
+    "3": {
+      "name": "Overpicked",
+      "definition": "Frequent false positives or duplicates, including picks on contamination, ice or carbon edges."
+    }
+  },
+  "scope": {
+    "original_fields": 200,
+    "excluded_reference_fields": 8,
+    "prediction_labels": [
+      "Underpicked",
+      "OK",
+      "Overpicked"
+    ],
+    "same_sample_as_earlier_run": true
+  },
+  "main": {
+    "batch_size": 5,
+    "original_batches_per_model": 40,
+    "metrics": {
+      "gpt-5.6-luna": {
+        "n": 192,
+        "correct": 111,
+        "accuracy": 0.578125,
+        "counts": {
+          "1": 25,
+          "2": 88,
+          "3": 79
+        },
+        "confusion": {
+          "1": {
+            "1": 2,
+            "2": 22,
+            "3": 1
+          },
+          "2": {
+            "1": 8,
+            "2": 55,
+            "3": 25
+          },
+          "3": {
+            "1": 1,
+            "2": 24,
+            "3": 54
+          }
+        },
+        "recall": {
+          "1": 0.08,
+          "2": 0.625,
+          "3": 0.6835443037974683
+        },
+        "balanced_accuracy": 0.46284810126582276,
+        "confidence": {
+          "low": {
+            "correct": 1,
+            "n": 1
+          },
+          "medium": {
+            "correct": 39,
+            "n": 88
+          },
+          "high": {
+            "correct": 71,
+            "n": 103
+          }
+        }
+      },
+      "gpt-6.1-terra": {
+        "n": 192,
+        "correct": 113,
+        "accuracy": 0.5885416666666666,
+        "counts": {
+          "1": 25,
+          "2": 88,
+          "3": 79
+        },
+        "confusion": {
+          "1": {
+            "1": 19,
+            "2": 2,
+            "3": 4
+          },
+          "2": {
+            "1": 32,
+            "2": 16,
+            "3": 40
+          },
+          "3": {
+            "1": 1,
+            "2": 0,
+            "3": 78
+          }
+        },
+        "recall": {
+          "1": 0.76,
+          "2": 0.18181818181818182,
+          "3": 0.9873417721518988
+        },
+        "balanced_accuracy": 0.6430533179900269,
+        "confidence": {
+          "low": {
+            "correct": 0,
+            "n": 0
+          },
+          "medium": {
+            "correct": 39,
+            "n": 104
+          },
+          "high": {
+            "correct": 74,
+            "n": 88
+          }
+        }
+      },
+      "gpt-6.2-sol": {
+        "n": 192,
+        "correct": 131,
+        "accuracy": 0.6822916666666666,
+        "counts": {
+          "1": 25,
+          "2": 88,
+          "3": 79
+        },
+        "confusion": {
+          "1": {
+            "1": 22,
+            "2": 1,
+            "3": 2
+          },
+          "2": {
+            "1": 36,
+            "2": 35,
+            "3": 17
+          },
+          "3": {
+            "1": 1,
+            "2": 4,
+            "3": 74
+          }
+        },
+        "recall": {
+          "1": 0.88,
+          "2": 0.3977272727272727,
+          "3": 0.9367088607594937
+        },
+        "balanced_accuracy": 0.7381453778289222,
+        "confidence": {
+          "low": {
+            "correct": 2,
+            "n": 9
+          },
+          "medium": {
+            "correct": 57,
+            "n": 98
+          },
+          "high": {
+            "correct": 72,
+            "n": 85
+          }
+        }
+      },
+      "gpt-6.2-astra": {
+        "n": 192,
+        "correct": 130,
+        "accuracy": 0.6770833333333334,
+        "counts": {
+          "1": 25,
+          "2": 88,
+          "3": 79
+        },
+        "confusion": {
+          "1": {
+            "1": 23,
+            "2": 1,
+            "3": 1
+          },
+          "2": {
+            "1": 41,
+            "2": 37,
+            "3": 10
+          },
+          "3": {
+            "1": 3,
+            "2": 6,
+            "3": 70
+          }
+        },
+        "recall": {
+          "1": 0.92,
+          "2": 0.42045454545454547,
+          "3": 0.8860759493670886
+        },
+        "balanced_accuracy": 0.7421768316072114,
+        "confidence": {
+          "low": {
+            "correct": 1,
+            "n": 1
+          },
+          "medium": {
+            "correct": 44,
+            "n": 86
+          },
+          "high": {
+            "correct": 85,
+            "n": 105
+          }
+        }
+      },
+      "gpt-6.3-astra": {
+        "n": 192,
+        "correct": 119,
+        "accuracy": 0.6197916666666666,
+        "counts": {
+          "1": 25,
+          "2": 88,
+          "3": 79
+        },
+        "confusion": {
+          "1": {
+            "1": 21,
+            "2": 2,
+            "3": 2
+          },
+          "2": {
+            "1": 44,
+            "2": 29,
+            "3": 15
+          },
+          "3": {
+            "1": 3,
+            "2": 7,
+            "3": 69
+          }
+        },
+        "recall": {
+          "1": 0.84,
+          "2": 0.32954545454545453,
+          "3": 0.8734177215189873
+        },
+        "balanced_accuracy": 0.6809877253548139,
+        "confidence": {
+          "low": {
+            "correct": 0,
+            "n": 6
+          },
+          "medium": {
+            "correct": 43,
+            "n": 93
+          },
+          "high": {
+            "correct": 76,
+            "n": 93
+          }
+        }
+      }
+    },
+    "baseline_always_ok": {
+      "correct": 88,
+      "n": 192,
+      "accuracy": 0.4583333333333333,
+      "balanced_accuracy": 0.3333333333333333
+    },
+    "same_ordered_batch_groups": true
+  },
+  "full_run_usage": {
+    "n_per_model": 200,
+    "total_assessments": 1000,
+    "total_tokens": 3360878,
+    "metrics": {
+      "gpt-5.6-luna": {
+        "usage": {
+          "input_tokens": 618482,
+          "cached_input_tokens": 49920,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 20001,
+          "reasoning_output_tokens": 11220
+        },
+        "total_tokens": 638483,
+        "estimated_usd": 0.138712,
+        "seconds": 543.643,
+        "batches": 40
+      },
+      "gpt-6.1-terra": {
+        "usage": {
+          "input_tokens": 642217,
+          "cached_input_tokens": 379264,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 8725,
+          "reasoning_output_tokens": 0
+        },
+        "total_tokens": 650942,
+        "estimated_usd": 0.3255412,
+        "seconds": 344.62500000000006,
+        "batches": 40
+      },
+      "gpt-6.2-sol": {
+        "usage": {
+          "input_tokens": 704373,
+          "cached_input_tokens": 225536,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 13536,
+          "reasoning_output_tokens": 1392
+        },
+        "total_tokens": 717909,
+        "estimated_usd": 1.1155876,
+        "seconds": 469.66900000000004,
+        "batches": 40
+      },
+      "gpt-6.2-astra": {
+        "usage": {
+          "input_tokens": 704365,
+          "cached_input_tokens": 343040,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 12850,
+          "reasoning_output_tokens": 583
+        },
+        "total_tokens": 717215,
+        "estimated_usd": 3.5418160000000003,
+        "seconds": 465.8999999999999,
+        "batches": 40
+      },
+      "gpt-6.3-astra": {
+        "usage": {
+          "input_tokens": 624042,
+          "cached_input_tokens": 20224,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 12287,
+          "reasoning_output_tokens": 3172
+        },
+        "total_tokens": 636329,
+        "estimated_usd": 5.3301136,
+        "seconds": 453.27900000000005,
+        "batches": 40
+      }
+    }
+  },
+  "cost_assumptions": {
+    "date": "2026-12-14",
+    "credits_per_million": {
+      "gpt-5.6-luna": [
+        5,
+        0.5,
+        30
+      ],
+      "gpt-6.1-terra": [
+        25,
+        1.25,
+        125
+      ],
+      "gpt-6.2-sol": [
+        50,
+        2.5,
+        250
+      ],
+      "gpt-6.2-astra": [
+        200,
+        10,
+        1000
+      ],
+      "gpt-6.3-astra": [
+        200,
+        10,
+        1000
+      ]
+    },
+    "usd_per_credit": 0.04,
+    "method": "Uncached input, cached input, recorded output; use output total without adding reasoning separately; comparison estimate."
+  },
+  "examples": [
+    {
+      "example": "01",
+      "reference": "2",
+      "model_labels": {
+        "gpt-5.6-luna": "2",
+        "gpt-6.1-terra": "2",
+        "gpt-6.2-sol": "2",
+        "gpt-6.2-astra": "2",
+        "gpt-6.3-astra": "2"
+      },
+      "matches": 5,
+      "evaluated": true,
+      "pick_count": 213,
+      "width": 538,
+      "height": 520,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-01-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-01-overlay.png",
+      "clean_sha256": "ddd4c29377e27e061e9b0b8dd24a6161f96a5fceb6e708dbce5a57b156c3f1cc",
+      "overlay_sha256": "9f81a75538913dae777a7a4755675be01508ad69d9a96c31f519fc3a62acdfa2",
+      "additional": false
+    },
+    {
+      "example": "02",
+      "reference": "2",
+      "model_labels": {
+        "gpt-5.6-luna": "2",
+        "gpt-6.1-terra": "3",
+        "gpt-6.2-sol": "2",
+        "gpt-6.2-astra": "2",
+        "gpt-6.3-astra": "2"
+      },
+      "matches": 4,
+      "evaluated": true,
+      "pick_count": 716,
+      "width": 962,
+      "height": 684,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-02-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-02-overlay.png",
+      "clean_sha256": "fab6df89cde5270f5e9ecde29e10598488862a0ab92c1cb66ddc1954b5eadcbc",
+      "overlay_sha256": "30eafc4599a71190163175b8780d69f0ba030a0fbbe8aa4299b05015877b824e",
+      "additional": false
+    },
+    {
+      "example": "03",
+      "reference": "2",
+      "model_labels": {
+        "gpt-5.6-luna": "1",
+        "gpt-6.1-terra": "1",
+        "gpt-6.2-sol": "1",
+        "gpt-6.2-astra": "1",
+        "gpt-6.3-astra": "1"
+      },
+      "matches": 0,
+      "evaluated": true,
+      "pick_count": 312,
+      "width": 684,
+      "height": 661,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-03-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-03-overlay.png",
+      "clean_sha256": "d13112ba9454f647f9b657a88c4ff9d9e55cacd5fb2b58eb3e5d4eef7425b7be",
+      "overlay_sha256": "483c03398b36713491acfedbdedbf1287ae535ce975cc787d259f90cc38cb07e",
+      "additional": false
+    },
+    {
+      "example": "04",
+      "reference": "1",
+      "model_labels": {
+        "gpt-5.6-luna": "3",
+        "gpt-6.1-terra": "1",
+        "gpt-6.2-sol": "1",
+        "gpt-6.2-astra": "1",
+        "gpt-6.3-astra": "1"
+      },
+      "matches": 4,
+      "evaluated": true,
+      "pick_count": 13,
+      "width": 940,
+      "height": 668,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-04-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-04-overlay.png",
+      "clean_sha256": "ec4c7eb907df93380f0b918a6409a7e9943c55f883cbd474982aced7c450e013",
+      "overlay_sha256": "2e3c90810575c5fae61e28d3a235aa78fe637515ff08aa3982af9c29b08831ee",
+      "additional": false
+    },
+    {
+      "example": "05",
+      "reference": "1",
+      "model_labels": {
+        "gpt-5.6-luna": "2",
+        "gpt-6.1-terra": "3",
+        "gpt-6.2-sol": "1",
+        "gpt-6.2-astra": "1",
+        "gpt-6.3-astra": "1"
+      },
+      "matches": 3,
+      "evaluated": true,
+      "pick_count": 351,
+      "width": 739,
+      "height": 714,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-05-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-05-overlay.png",
+      "clean_sha256": "2ae9e7c8603b8648f9395fd67cf2a1618f1e7763824f59e8bbe61a0966599708",
+      "overlay_sha256": "ac797659d9842721b72d4e58e4662c7ff25d5c1f25a9b07d74516736eaf79d87",
+      "additional": false
+    },
+    {
+      "example": "06",
+      "reference": "3",
+      "model_labels": {
+        "gpt-5.6-luna": "3",
+        "gpt-6.1-terra": "3",
+        "gpt-6.2-sol": "3",
+        "gpt-6.2-astra": "3",
+        "gpt-6.3-astra": "3"
+      },
+      "matches": 5,
+      "evaluated": true,
+      "pick_count": 901,
+      "width": 476,
+      "height": 431,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-06-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-06-overlay.png",
+      "clean_sha256": "c2c1f810e59acc66849169ff88421858066d0c7e12ebbbe3e51ca910128b2f5a",
+      "overlay_sha256": "948bf85a8e8d36bff35dc4ee61683548b367dd8f829c8f45c31e7971a600a2e8",
+      "additional": false
+    },
+    {
+      "example": "07",
+      "reference": "3",
+      "model_labels": {
+        "gpt-5.6-luna": "3",
+        "gpt-6.1-terra": "3",
+        "gpt-6.2-sol": "3",
+        "gpt-6.2-astra": "3",
+        "gpt-6.3-astra": "3"
+      },
+      "matches": 5,
+      "evaluated": true,
+      "pick_count": 3305,
+      "width": 538,
+      "height": 520,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-07-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-07-overlay.png",
+      "clean_sha256": "97a78ad974d253187a3654867281dc57184ae8e9c39ee95696cac76dc7094057",
+      "overlay_sha256": "c0622db3c86063f53e87a9fbdba93aae41ba1cbbec4aad68031b3929a3aa3dcd",
+      "additional": false
+    },
+    {
+      "example": "08",
+      "reference": "3",
+      "model_labels": {
+        "gpt-5.6-luna": "3",
+        "gpt-6.1-terra": "3",
+        "gpt-6.2-sol": "2",
+        "gpt-6.2-astra": "2",
+        "gpt-6.3-astra": "2"
+      },
+      "matches": 2,
+      "evaluated": true,
+      "pick_count": 397,
+      "width": 579,
+      "height": 560,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-08-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-08-overlay.png",
+      "clean_sha256": "401c53b745e07f401e65933dfb9be86622c4af51218394135844cca464e6f6ea",
+      "overlay_sha256": "2e26fc3a46d6147acb647d4fff68c8e527d1cf836d7514a9e6d079355f3d2ca2",
+      "additional": false
+    },
+    {
+      "example": "09",
+      "reference": "1",
+      "model_labels": {
+        "gpt-5.6-luna": "1",
+        "gpt-6.1-terra": "1",
+        "gpt-6.2-sol": "1",
+        "gpt-6.2-astra": "1",
+        "gpt-6.3-astra": "1"
+      },
+      "matches": 5,
+      "evaluated": true,
+      "pick_count": 45,
+      "width": 561,
+      "height": 561,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-09-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-09-overlay.png",
+      "clean_sha256": "a1b203912a279e2830039256e912e05cc6b3cfcc8257a27f6e5c5ef570f40cf3",
+      "overlay_sha256": "121ebdd2511eea58c54b8da4d1b6b8f2a3e0cebae0918c61c114d686f25f3313",
+      "additional": true
+    },
+    {
+      "example": "10",
+      "reference": "1",
+      "model_labels": {
+        "gpt-5.6-luna": "2",
+        "gpt-6.1-terra": "3",
+        "gpt-6.2-sol": "3",
+        "gpt-6.2-astra": "3",
+        "gpt-6.3-astra": "3"
+      },
+      "matches": 0,
+      "evaluated": true,
+      "pick_count": 191,
+      "width": 561,
+      "height": 561,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-10-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-10-overlay.png",
+      "clean_sha256": "1c877384f7a0effeed905cdfdfcddab19b9ae4c6a8732711e7bae21ba832a6ed",
+      "overlay_sha256": "14b9235d4edd8beb59691d2c9eda494ae9f616289db8f1713b7f254238e60774",
+      "additional": true
+    },
+    {
+      "example": "11",
+      "reference": "2",
+      "model_labels": {
+        "gpt-5.6-luna": "2",
+        "gpt-6.1-terra": "2",
+        "gpt-6.2-sol": "2",
+        "gpt-6.2-astra": "2",
+        "gpt-6.3-astra": "2"
+      },
+      "matches": 5,
+      "evaluated": true,
+      "pick_count": 124,
+      "width": 740,
+      "height": 526,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-11-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-11-overlay.png",
+      "clean_sha256": "c1393aca13b082fdc1c86f5fb19471ebb39e87e435d07ebe799fbdf5746d793b",
+      "overlay_sha256": "f62f17cefb471bf788b21654cbc642271ed586e94e117cc08e7502cc6308bd06",
+      "additional": true
+    },
+    {
+      "example": "12",
+      "reference": "1",
+      "model_labels": {
+        "gpt-5.6-luna": "2",
+        "gpt-6.1-terra": "2",
+        "gpt-6.2-sol": "2",
+        "gpt-6.2-astra": "2",
+        "gpt-6.3-astra": "2"
+      },
+      "matches": 0,
+      "evaluated": true,
+      "pick_count": 94,
+      "width": 561,
+      "height": 561,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-12-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-12-overlay.png",
+      "clean_sha256": "0b07b906234852c7bec14ed9793f829e95962c04c718e44b061180daa584d6ae",
+      "overlay_sha256": "c3d4d16eb460014600e8f8e741a6093872b06d62df5e50f8a8d1aa9e39d7edde",
+      "additional": true
+    },
+    {
+      "example": "13",
+      "reference": "1",
+      "model_labels": {
+        "gpt-5.6-luna": "1",
+        "gpt-6.1-terra": "1",
+        "gpt-6.2-sol": "1",
+        "gpt-6.2-astra": "1",
+        "gpt-6.3-astra": "1"
+      },
+      "matches": 5,
+      "evaluated": true,
+      "pick_count": 0,
+      "width": 561,
+      "height": 561,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-13-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-13-overlay.png",
+      "clean_sha256": "dd40af65505398b470df4b084596780ebec49b6fbc3becde3de8f3bf8e2679b8",
+      "overlay_sha256": "ee23d46366aa70a0c047297f509a2318253b2970b51fd9788057389b816c4667",
+      "additional": true
+    },
+    {
+      "example": "14",
+      "reference": "2",
+      "model_labels": {
+        "gpt-5.6-luna": "2",
+        "gpt-6.1-terra": "1",
+        "gpt-6.2-sol": "1",
+        "gpt-6.2-astra": "1",
+        "gpt-6.3-astra": "1"
+      },
+      "matches": 1,
+      "evaluated": true,
+      "pick_count": 226,
+      "width": 538,
+      "height": 520,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-14-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-14-overlay.png",
+      "clean_sha256": "4b39e535980e0d9c34e06b355d836c83e970fea81668edd9d935e51f8c1f8ebb",
+      "overlay_sha256": "ecbda026b7af1dfc34e5eb935b0341f1d8e7b8f7bb592e3b5425365ac19031b3",
+      "additional": true
+    },
+    {
+      "example": "15",
+      "reference": "2",
+      "model_labels": {
+        "gpt-5.6-luna": "2",
+        "gpt-6.1-terra": "3",
+        "gpt-6.2-sol": "2",
+        "gpt-6.2-astra": "2",
+        "gpt-6.3-astra": "1"
+      },
+      "matches": 3,
+      "evaluated": true,
+      "pick_count": 415,
+      "width": 962,
+      "height": 684,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-15-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-15-overlay.png",
+      "clean_sha256": "9f2a9a11460ac5fd6f3e54f366caeed87b7c34035e7200924e9e650e9d96c505",
+      "overlay_sha256": "131ea6cafad2de31bed2d07cf6dee1142a74b83e26c56273eee5cc6707a34bc8",
+      "additional": true
+    },
+    {
+      "example": "16",
+      "reference": "3",
+      "model_labels": {
+        "gpt-5.6-luna": "2",
+        "gpt-6.1-terra": "1",
+        "gpt-6.2-sol": "1",
+        "gpt-6.2-astra": "1",
+        "gpt-6.3-astra": "1"
+      },
+      "matches": 0,
+      "evaluated": true,
+      "pick_count": 197,
+      "width": 561,
+      "height": 561,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-16-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-16-overlay.png",
+      "clean_sha256": "3e7efa7c6bebb896fecd055a12d6799310304be6b2750427df8656f322d8bf85",
+      "overlay_sha256": "0ffc70231cd62cc02e9b13821d2c816fe9a69e7be9b0856ef1956727a5ea59c3",
+      "additional": true
+    },
+    {
+      "example": "17",
+      "reference": "3",
+      "model_labels": {
+        "gpt-5.6-luna": "2",
+        "gpt-6.1-terra": "3",
+        "gpt-6.2-sol": "3",
+        "gpt-6.2-astra": "2",
+        "gpt-6.3-astra": "3"
+      },
+      "matches": 3,
+      "evaluated": true,
+      "pick_count": 1289,
+      "width": 958,
+      "height": 680,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-17-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-17-overlay.png",
+      "clean_sha256": "376cb823e051ce7770f81162ed75a6a147a811a00545c5549ed4d025e2bffcb4",
+      "overlay_sha256": "6c9f0ca27bbc795891de58721ad0f818084d7fb9bd2cda50612121563455a72d",
+      "additional": true
+    },
+    {
+      "example": "18",
+      "reference": "3",
+      "model_labels": {
+        "gpt-5.6-luna": "3",
+        "gpt-6.1-terra": "3",
+        "gpt-6.2-sol": "3",
+        "gpt-6.2-astra": "3",
+        "gpt-6.3-astra": "3"
+      },
+      "matches": 5,
+      "evaluated": true,
+      "pick_count": 233,
+      "width": 740,
+      "height": 526,
+      "clean_asset": "assets/particle-selection-2026-12-29/example-18-clean.png",
+      "overlay_asset": "assets/particle-selection-2026-12-29/example-18-overlay.png",
+      "clean_sha256": "30e300a3d5e8b73351d19620a0b8d2fb252c0f369610785d26a6e0663835bd5c",
+      "overlay_sha256": "24f9e99a7122bd6c886092eb10e245fc754c24859f81afc69fd5ab4b908f4dde",
+      "additional": true
+    }
+  ],
+  "example_selection": "Eight non-filamentous evaluated fields in the main gallery: three OK, two Underpicked and three Overpicked. Ten additional evaluated fields include filament examples; not a random sample.",
+  "run_started_local": "2026-12-29T23:00:48-05:00"
+}
