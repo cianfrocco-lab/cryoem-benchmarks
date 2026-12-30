@@ -13,6 +13,7 @@ We test which parts of single-particle cryo-EM analysis can be handed off to an 
 - [Particle selection](https://cryoem-benchmarks.lsi.umich.edu/particle-selection-2026-12-29.html): Models assess existing particle picks as Underpicked, OK or Overpicked; the report includes agreement, costs and paired micrograph examples.
 - [Workflows](https://cryoem-benchmarks.lsi.umich.edu/workflows.html): Proposed benchmarks for going from raw movie frames to 2D classes, going from 2D classes to a final 3D map, and diagnosing errors in failed cryo-EM jobs. No workflow scores are reported yet.
 - [Models](https://cryoem-benchmarks.lsi.umich.edu/updates.html): Lists models we have tested and providers we plan to test.
+- [Publications](https://cryoem-benchmarks.lsi.umich.edu/publications.html): Research papers, preprints, and technical reports on agentic AI and autonomous cryo-EM.
 - [Events](https://cryoem-benchmarks.lsi.umich.edu/events.html): Workshops and meetings on autonomous cryo-EM.
 
 This project is maintained by Michael Cianfrocco and Lai Wei at the University of Michigan. See [About](https://cryoem-benchmarks.lsi.umich.edu/about.html).

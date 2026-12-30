@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research papers, preprints, and technical reports on cryo-EM AI agents, autonomous data collection, reconstruction, and atomic model building.">
+  <link rel="canonical" href="https://cryoem-benchmarks.lsi.umich.edu/publications.html">
+  <title>Publications: AI agents in cryo-EM | Autonomous cryo-EM benchmarks</title>
+  <link rel="stylesheet" href="./platform.css">
+  <link rel="stylesheet" href="./publications.css">
+  <link rel="icon" type="image/svg+xml" href="./open-frame-logo.svg">
+</head>
+<body class="results production">
+  <a class="skip" href="#content">Skip to content</a>
+  <header><div class="shell mast"><a class="brand" href="./">Autonomous cryo-EM benchmarks</a></div></header>
+  <div class="shell desk">
+    <nav class="desk-nav" aria-label="Site navigation"><div class="benchmark-nav-group" role="group" aria-labelledby="benchmark-nav-heading"><p class="label" id="benchmark-nav-heading">BENCHMARKS</p><a href="./decisions.html">Decisions</a><a href="./workflows.html">Workflows</a></div><a class="nav-section-link" href="./updates.html">Models</a><a class="nav-section-link" href="./publications.html" aria-current="page">Publications</a><a class="nav-section-link" href="./events.html">Events</a><a class="nav-section-link" href="./about.html">About</a></nav>
+    <main id="content" class="publications-main">
+      <div class="intro">
+        <h1>Publications</h1>
+        <p class="subtitle">Preprints, publications and technical reports on agentic AI and autonomous cryo-EM.</p>
+        <p class="pub-updated">Last updated: December 30, 2026</p>
+      </div>
+      <nav class="pub-toc" aria-labelledby="pub-toc-title">
+        <h2 id="pub-toc-title">Contents</h2>
+        <ul>
+          <li><a href="#acquisition">Sample preparation and data collection</a></li>
+          <li><a href="#reconstruction">Image processing and 3D reconstruction</a></li>
+          <li><a href="#model-building">Atomic model building and refinement</a></li>
+          <li><a href="#benchmarks">Benchmarks and scientific analysis</a></li>
+        </ul>
+      </nav>
+      <section class="pub-section" id="acquisition" aria-labelledby="acquisition-title">
+        <h2 id="acquisition-title">Sample preparation and data collection</h2>
+        <ul class="pub-list">
+          <li>
+            <h3><a href="https://elifesciences.org/reviewed-preprints/88640">Optimized path planning surpasses human efficiency in cryo-EM imaging</a></h3>
+            <p class="pub-meta">Li et al. · University of Michigan and collaborators · July 2023 · eLife reviewed preprint</p>
+            <p class="pub-desc">cryoRL uses reinforcement learning to select imaging targets to maximize high-quality micrograph yield within an acquisition time budget.</p>
+            <p class="pub-links"><a href="https://github.com/IBM/CryoRL-pytorch">Code</a></p>
+          </li>
+          <li>
+            <h3><a href="https://arxiv.org/abs/2410.13109">Latency-aware contextual bandit: Application to cryo-EM data collection</a></h3>
+            <p class="pub-meta">Wei et al. · University of Michigan · October 2024 (revised October 2025) · arXiv preprint</p>
+            <p class="pub-desc">A contextual bandit framework selects acquisition targets while accounting for spatially varying microscope transition delays.</p>
+          </li>
+          <li>
+            <h3><a href="https://blog.generatebiomedicines.com/cartographer/">Agentic automation of cryo-EM with Cartographer</a></h3>
+            <p class="pub-meta">Curtis et al. · Generate Biomedicines · December 2026 · Technical report</p>
+            <p class="pub-desc">Agent-directed microscope operation, including adaptive target selection, alignment checks and recovery from instrument errors.</p>
+          </li>
+          <li>
+            <h3><a href="https://doi.org/10.64898/2026.12.22.776183">Agentic control of cryo-FIB-SEM for autonomous lamella preparation</a></h3>
+            <p class="pub-meta">Cleeve et al. · Biohub and collaborators · December 2026 · bioRxiv preprint</p>
+            <p class="pub-desc">An LLM agent controls cryo-FIB-SEM, selects milling sites and adapts lamella preparation to the specimen.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="pub-section" id="reconstruction" aria-labelledby="reconstruction-title">
+        <h2 id="reconstruction-title">Image processing and 3D reconstruction</h2>
+        <ul class="pub-list">
+          <li>
+            <h3><a href="https://doi.org/10.1107/S2053230X25008866">CryoSift: an accessible and automated CNN-driven tool for cryo-EM 2D class selection</a></h3>
+            <p class="pub-meta">Schäfer et al. · Scripps Research, Florida State University and University of Michigan · November 2025 · Acta Crystallographica Section F</p>
+            <p class="pub-desc">Uses a convolutional neural network to score 2D class averages and automate particle selection in iterative classification workflows.</p>
+            <p class="pub-links"><a href="https://github.com/stagg/Magellon/tree/main/Sandbox/particle_processor">Code</a></p>
+          </li>
+          <li>
+            <h3><a href="https://doi.org/10.64898/2026.04.16.718662">cryoAgent: An agentic workflow for robust and adaptive end-to-end cryo-EM image processing</a></h3>
+            <p class="pub-meta">Li et al. · Chinese Academy of Sciences · April 2026 (revised 2026) · bioRxiv preprint</p>
+            <p class="pub-desc">Combines a standard processing workflow with agents for error recovery, heterogeneous reconstruction and iterative optimization.</p>
+            <p class="pub-links"><a href="https://github.com/smallelephant9516/cryoAgent">Code</a></p>
+          </li>
+          <li>
+            <h3><a href="https://doi.org/10.64898/2026.10.29.762908">Agentic cryo-EM structure determination with CryoPilot</a></h3>
+            <p class="pub-meta">Punuru et al. · Purdue University · October 2026 · bioRxiv preprint</p>
+            <p class="pub-desc">Two LLM agents perform adaptive CryoSPARC processing and atomic model building. Evaluated on nine EMPIAR datasets.</p>
+          </li>
+          <li>
+            <h3><a href="https://doi.org/10.64898/2026.11.04.764334">Prokaryotic homologs of the major vault protein form engineerable vault nanocapsules</a></h3>
+            <p class="pub-meta">Athukoralage et al. · Anthropic · November 2026 · bioRxiv preprint</p>
+            <p class="pub-desc">A structural biology study in which Claude ran RELION processing with human guidance on analysis decisions.</p>
+            <p class="pub-links"><a href="https://www.anthropic.com/research/investigating-vault-particles-with-claude">Technical report</a></p>
+          </li>
+          <li>
+            <h3><a href="https://doi.org/10.64898/2026.11.23.768522">EM-Claw: An experience-grounded language-model agent for auto cryo-EM single-particle analysis</a></h3>
+            <p class="pub-meta">Shan et al. · Eric Xu lab · November 2026 · bioRxiv preprint</p>
+            <p class="pub-desc">Uses prior processing experience and intermediate results to choose and revise CryoSPARC and RELION jobs.</p>
+            <p class="pub-links"><a href="https://github.com/ericxu-lab/em-claw">Code</a></p>
+          </li>
+        </ul>
+      </section>
+      <section class="pub-section" id="model-building" aria-labelledby="model-building-title">
+        <h2 id="model-building-title">Atomic model building and refinement</h2>
+        <ul class="pub-list">
+          <li>
+            <h3><a href="https://doi.org/10.64898/2026.05.18.725842">StructAgent: Orchestrating cryo-EM model building and refinement with a multi-agent LLM system</a></h3>
+            <p class="pub-meta">Guo · Netherlands Cancer Institute · May 2026 · bioRxiv preprint</p>
+            <p class="pub-desc">Two agents coordinate modeling and refinement software, with expert approval of consequential model changes.</p>
+            <p class="pub-links"><a href="https://github.com/bhgtiger/StructAgent">Code</a></p>
+          </li>
+          <li>
+            <h3><a href="https://doi.org/10.64898/2026.08.15.745007">CryoForge: a high-fidelity cryo-EM modeling agent that knows when to act and stop</a></h3>
+            <p class="pub-meta">Feng et al. · Shandong University and collaborators · August 2026 (revised December 2026) · bioRxiv preprint</p>
+            <p class="pub-desc">Uses learned action selection and independent quality checks to decide whether local model corrections should be retained or reverted.</p>
+          </li>
+          <li>
+            <h3><a href="https://doi.org/10.64898/2026.10.05.756902">AI agent supervision of structural model building and refinement</a></h3>
+            <p class="pub-meta">Wu and Chueh · Academia Sinica · October 2026 · bioRxiv preprint</p>
+            <p class="pub-desc">Claude Code coordinates model building, refinement and validation programs across 24 cryo-EM and crystallography cases.</p>
+          </li>
+          <li>
+            <h3><a href="https://blog.generatebiomedicines.com/aria/">Molecular structures at scale with Aria</a></h3>
+            <p class="pub-meta">Zimmerman et al. · Generate Biomedicines · December 2026 · Technical report</p>
+            <p class="pub-desc">Agentic model building from density maps and protein sequences, with iterative refinement and validation.</p>
+          </li>
+          <li>
+            <h3><a href="https://www.phenix-online.org/documentation/reference/ai_agent.html">Phenix AI Agent</a></h3>
+            <p class="pub-meta">Phenix · Undated · Software documentation</p>
+            <p class="pub-desc">A tool for coordinating structure determination using Phenix programs from natural-language instructions. Dedicated evaluation publication not identified.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="pub-section" id="benchmarks" aria-labelledby="benchmarks-title">
+        <h2 id="benchmarks-title">Benchmarks and scientific analysis</h2>
+        <ul class="pub-list">
+          <li>
+            <h3><a href="https://benchmarks.bio/papers/structurebench.pdf">BioSecBench-Structure: Benchmarking the structural reasoning of AI agents for pathogen risk assessment and countermeasure design</a></h3>
+            <p class="pub-meta">Wang et al. · LatchBio · November 2026 · Working manuscript</p>
+            <p class="pub-desc">Evaluates agents' interpretation of experimental and predicted molecular structures, including cryo-EM-derived structures, rather than image processing.</p>
+          </li>
+          <li>
+            <h3><a href="https://arxiv.org/abs/2612.13502">AI4Sci-Bench: End-to-end science tasks for AI agents</a></h3>
+            <p class="pub-meta">Luo et al. · Scale AI and academic collaborators · December 2026 · arXiv preprint</p>
+            <p class="pub-desc">A broader scientific agent benchmark including a task for estimating selection-corrected cryo-EM conformational populations.</p>
+            <p class="pub-links"><a href="https://labs.scale.com/ai4science">Task descriptions</a></p>
+          </li>
+          <li>
+            <h3><a href="https://cdn.openai.com/pdf/cryoanalysisbench.pdf">CryoAnalysisBench</a></h3>
+            <p class="pub-meta">Cort et al. · Ligo Biosciences and OpenAI · December 2026 · Research manuscript</p>
+            <p class="pub-desc">A 100-task benchmark of autonomous cryo-EM map reconstruction, model building, and local resolution improvement.</p>
+            <p class="pub-links"><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/">Research overview</a></p>
+          </li>
+          <li>
+            <h3><a href="https://doi.org/10.64898/2026.12.16.772987">Enabling AI-driven scientific reasoning through connected experimental data</a></h3>
+            <p class="pub-meta">Madugula et al. · Oak Ridge National Laboratory · December 2026 · bioRxiv preprint</p>
+            <p class="pub-desc">An MCP-enabled LLM agent retrieves experimental data and runs analysis tools, including comparisons of AFM and cryo-EM measurements.</p>
+          </li>
+        </ul>
+      </section>
+    <footer class="site-footer" role="contentinfo"><span>Cianfrocco Lab · Life Sciences Institute · University of Michigan</span><span>© 2026 Regents of the University of Michigan</span></footer>
+    </main>
+  </div>
+</body>
+</html>
